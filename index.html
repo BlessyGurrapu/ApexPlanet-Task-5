@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ShopEasy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+<h1>ShopEasy</h1>
+
+<input
+type="text"
+id="search"
+placeholder="Search Products">
+
+<div>
+
+<a href="cart.html">
+🛒 Cart
+</a>
+
+<button onclick="logout()">
+Logout
+</button>
+
+</div>
+
+</header>
+
+<section class="hero">
+<h2>Welcome To ShopEasy</h2>
+<p>Best Deals Everyday</p>
+</section>
+
+<section
+class="products"
+id="product-list">
+</section>
+
+<script src="script.js"></script>
+
+<script>
+if(!localStorage.getItem("user")){
+window.location="login.html";
+}
+
+function logout(){
+localStorage.removeItem("user");
+window.location="login.html";
+}
+</script>
+
+</body>
+</html>
